@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "运行编译脚本",
+            "type": "shell",
+            "request": "launch",
+            "command": "${workspaceFolder}/build_and_run.sh",
+            "cwd": "${workspaceFolder}",
+            "preLaunchTask": null
+        }
+    ]
+}

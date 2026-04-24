@@ -1,0 +1,3 @@
+/hpcweek/home/s3240101027/HPCWeek_SPMM/cmake-build-debug/CMakeFiles/spmm.dir
+/hpcweek/home/s3240101027/HPCWeek_SPMM/cmake-build-debug/CMakeFiles/edit_cache.dir
+/hpcweek/home/s3240101027/HPCWeek_SPMM/cmake-build-debug/CMakeFiles/rebuild_cache.dir

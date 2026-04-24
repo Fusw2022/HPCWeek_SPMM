@@ -1,0 +1,4 @@
+/usr/bin/cmake -DCMAKE_BUILD_TYPE=Debug -G "Unix Makefiles" -S /hpcweek/home/s3240101027/HPCWeek_SPMM -B /hpcweek/home/s3240101027/HPCWeek_SPMM/cmake-build-debug
+-- Configuring done (0.1s)
+-- Generating done (0.1s)
+-- Build files have been written to: /hpcweek/home/s3240101027/HPCWeek_SPMM/cmake-build-debug

@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -Wl,--dependency-file=CMakeFiles/spmm.dir/link.d CMakeFiles/spmm.dir/main.cpp.o CMakeFiles/spmm.dir/src/spmm_opt.cpp.o CMakeFiles/spmm.dir/src/spmm_ref.cpp.o CMakeFiles/spmm.dir/src/test_case.cpp.o -o spmm  /usr/lib/gcc/aarch64-linux-gnu/14/libgomp.so /usr/lib/aarch64-linux-gnu/libpthread.a
